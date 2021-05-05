@@ -18,5 +18,6 @@ silicone tube ID 3mm
 rubber band
 **other materials**
 fishing line
+fibers | | | 50 m total | sternfaden (strong sewing thread) or braided fishing line | [sternfaden](https://www.coop.ch/de/haushalt-tier/haushalt-kueche/uebrige-haushaltsartikel/sternfaden-2x20m-weiss/p/4201827), [braided fishing line](https://www.galaxus.ch/en/s3/product/berkley-x5-braid-1420kg-014mm-fishing-lines-14788477)
 mesh fabric
 plastic spoon||||easier to handle silicone
