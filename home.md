@@ -12,6 +12,6 @@ GitLab Wiki is used in order to track changes (it's git controlled!), make it ea
 # Certified Master Siliconiers
 ![image](uploads/488891f3c8686421e1e9c93b5913517c/image.png)
 
-*Those who have have gone through the whole fabrication process themselves AND improved a part of the design shall be certified as a Master Siliconier.*
+*Those who have have gone through the whole fabrication process themselves AND improved a part of the design / fabrication process shall be certified as a Master Siliconier.*
 * Yasunori Toshimitsu
 * Ki Wan Wong
