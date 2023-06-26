@@ -4,7 +4,7 @@ Welcome to 3d-soft-trunk wiki! This wiki contains information regarding using an
 There are a lot of folders in the repo which might be confusing. If you're new to the code, the relevant folders for you will likely only be `apps/`, which contains implementations using the code structure, `config/` which contains robot configuration YAML files, and `src/`, which contains the code structure itself. Most other folders are either used by CMake or contain experiments from old publications.
 
 ## Fabrication
-If you want to (or need to, let's be honest) fabricate your own SoPrA arm, refer to the `Manufacturing` chapter. It will walk you through casting of a chamber, combination into a segment, and the addition of multiple segments to create an arm. Note that it is currently out of date.
+If you want to (or need to, let's be honest) fabricate your own SoPrA arm, refer to the `Manufacturing` chapter. It will walk you through casting of a chamber, combination into a segment, and the addition of multiple segments to create an arm. Note that it may not be the latest method being used at SRL. STL files are available here: https://polybox.ethz.ch/index.php/s/VNXFbmvZsnFQNBf
 
 ## Design Principles
 The 3d-soft-trunk repo uses a hierarchical code structure, in which information flows upward and is collected in standardized objects. This allows modules such as sensors and models to be exchanged easily. The main objects are as following:
